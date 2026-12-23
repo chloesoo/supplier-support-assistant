@@ -57,6 +57,4 @@ You can change the models with the `WRITER_MODEL` and `CHECKER_MODEL` environmen
 
 ## How I built it
 
-Built with [Claude Code](https://claude.com/claude-code), Python, Streamlit and the Gemini API.
-
-<!-- Add a few sentences in your own words: what you designed, what you tested, what went wrong and how you fixed it. -->
+Built with Claude Code, Python, Streamlit and the Gemini API. I designed the workflow and checking approach, and used Claude Code to write and iterate on the code. While testing, I found that the edit option was hard to find, so I made the drafted reply directly editable with a re-check button, so a reviewer's own changes get verified too. I also added automatic retries, because some models were often overloaded and returned errors.
